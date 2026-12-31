@@ -1,46 +1,95 @@
-![Header](https://github.com/SudarshanProCoder/SudarshanProCoder/blob/main/Logo.png "Header")
+<div align="center">
 
-<p align="center">
-<a href="https://www.linkedin.com/in/sudarshan-date-49a80b204"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp; 
-<a href="https://www.instagram.com/sudarshan.coder/"><img src="https://img.shields.io/badge/instagram-%23E4405F.svg?&style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>&nbsp;
-<a href="mailto:sudarshandate21@gmail.com"><img src="https://img.shields.io/badge/-gmail-c14438?style=for-the-badge&logo=Gmail&logoColor=white" alt="Gmail" /></a>	
-</p>
+<img src="./assets/hero-chalkboard.svg" width="100%" alt="Sudarshan Date writes his name on a chalkboard: SDE 1 at Vector Consulting Group. Good Code. Better Future."/>
 
+<br/><br/>
 
-### <img src="https://github.com/SudarshanProCoder/SudarshanProCoder/blob/main/hello.gif" width="29px"> Hey folks! <br><br>
+## About me
 
-<img align="right" alt="GIF" src="https://github.com/SudarshanProCoder/SudarshanProCoder/blob/main/coder.gif?raw=true" width="500" height="340" />
+<img src="./assets/player-card.svg" width="100%" alt="Player card: Sudarshan Date, Full-Stack SDE. SDE 1 at Vector Consulting Group, B.Tech Computer Engineering at SAKEC 2023-26, Diploma in IT 2020-2023, CGPA 8.5 and diploma 88.19%."/>
 
-- 🤖 Completed Diploma In Information Technology Engineering student at Bharati Vidyapeeth College of Engineering, Navi Mumbai & pursuing computer engineering at Shah And Anchor College of Engineering. I am a self-motivated, creative and technically sound computer engineering student with a keen interest in learning new technologies.
+<br/><br/>
 
-- 👉 My skills spans over Web Development, Machine Learning and AI, App Development.
+## Me, in ASCII
 
-- 💡 I am currently developing decemtralised applications using Blockchain Technology. 
+<img src="./assets/me-ascii.svg" width="100%" alt="Sudarshan in animated colour ASCII art, blinking and breathing, next to a terminal typing whoami."/>
 
+<sub>Every dot is a coloured text character. No video, no GIF: just text inside an SVG.</sub>
 
-<br />
+<br/><br/>
 
+## Skills
 
-<h1 align="center"> 🚀 Technology Stack</h1>
+<img src="./assets/skill-tree.svg" width="100%" alt="Skill tree. Frontend: React, TypeScript, JavaScript, Angular, HTML/CSS, Tailwind. Backend: C#/ASP.NET, Python/Django, Java/Spring Boot, Node/Express, Rust, REST APIs. Data and DevOps: MS SQL Server, PostgreSQL, MongoDB, Redis/Kafka, Azure DevOps, Docker/Actions."/>
 
+<br/><br/>
 
-|               |           |
-|       ---     |    ---    |
-| `Web Development`     | ![HTML5](https://img.shields.io/badge/-HTML5-CC2400?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-E24800?style=for-the-badge&logo=css3) ![PHP](https://img.shields.io/badge/-PHP-CC2400?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/-JavaScript-FE7601?style=for-the-badge&logo=javascript) ![Bootstrap](https://img.shields.io/badge/bootstrap-FE9A00?style=for-the-badge&logo=bootstrap&logoColor=white)|
-| `Languages & Frameworks`   | ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![C++](https://img.shields.io/badge/-C++-034D9A?style=for-the-badge&logo=c%2B%2B) ![Java](https://img.shields.io/badge/-java-%23ED8B00?style=for-the-badge&logo=Java&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-307BBD?style=for-the-badge&logo=mysql&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![React Native](https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Shell Script](https://img.shields.io/badge/shell_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white) ![Typescript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white) ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) |
-| `Tools & Platforms`       | ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-5D1A60?style=for-the-badge&logo=visual%20studio%20code&logoColor=white) ![Git](https://img.shields.io/badge/Git-682181?style=for-the-badge&logo=git&logoColor=white) ![Heroku](https://img.shields.io/badge/Heroku-AA2690?style=for-the-badge&logo=heroku&logoColor=white)  ![Adobe Illustrator](https://img.shields.io/badge/adobeillustrator-%23FF9A00.svg?style=for-the-badge&logo=adobeillustrator&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=azure-devops&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![MYSQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white) |
-| `Machine Learning & Deep Learning` | ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Seaborn](https://img.shields.io/badge/Seaborn-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)|
+## Projects
 
+<a href="https://github.com/SudarshanProCoder/winevents"><img src="./assets/carts/winevents.svg" width="32%" alt="winevents"/></a>
+<a href="https://github.com/SudarshanProCoder/Digital-Banking-System"><img src="./assets/carts/digital-banking-system.svg" width="32%" alt="Digital Banking System"/></a>
+<a href="https://github.com/SudarshanProCoder/Resume-Builder"><img src="./assets/carts/resume-builder.svg" width="32%" alt="Resume Builder"/></a>
+<a href="https://github.com/SudarshanProCoder/optics-framework"><img src="./assets/carts/optics-framework.svg" width="32%" alt="optics-framework"/></a>
+<a href="https://github.com/SudarshanProCoder/Expense-Tracker"><img src="./assets/carts/expense-tracker.svg" width="32%" alt="Expense Tracker"/></a>
+<a href="https://github.com/SudarshanProCoder/NLP_MODEL_CHATBOT"><img src="./assets/carts/nlp_model_chatbot.svg" width="32%" alt="NLP Chatbot"/></a>
+
+<sub>Click a cartridge to open the project. <a href="https://github.com/SudarshanProCoder?tab=repositories">See all repos →</a></sub>
+
+<br/><br/>
+
+## Achievements
+
+<img src="./assets/achievements.svg" width="100%" alt="Achievements: 63 public repos, 6+ years on GitHub, 8.5 B.Tech CGPA, 88.19% diploma score, 17 followers."/>
+
+<br/><br/>
+
+## What I'm up to
+
+<img src="./assets/dialog.svg" width="100%" alt="Sudarshan: Hey traveler! I'm an SDE at Vector Consulting. I build with React TS, .NET, Django and Spring Boot. Daily loop: Code, Debug, Learn, Improve, Repeat."/>
+
+<br/><br/>
+
+## Contributions
+
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution city"/>
+<img src="https://raw.githubusercontent.com/SudarshanProCoder/SudarshanProCoder/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph"/>
+
+<sub>Both rebuild every day from my real contributions.</sub>
+
+<br/><br/>
+
+## Contact
+
+<img src="./assets/save-point.svg" width="100%" alt="Save point: let's build something together. sudarshandate21@gmail.com"/>
+
+<a href="mailto:sudarshandate21@gmail.com"><img src="https://img.shields.io/badge/Email-ffd84d?style=for-the-badge&logo=gmail&logoColor=0b1020" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sudarshan-date-49a80b204"><img src="https://img.shields.io/badge/LinkedIn-5ec8ff?style=for-the-badge&logo=linkedin&logoColor=0b1020" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/sudarshan.coder/"><img src="https://img.shields.io/badge/Instagram-ff6fae?style=for-the-badge&logo=instagram&logoColor=0b1020" alt="Instagram"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=SudarshanProCoder&color=7ee787&style=for-the-badge&label=PLAYERS+VISITED" alt="Profile views"/>
+
+<br/><br/>
+
+<details>
+<summary><b>How this profile is made</b></summary>
 <br/>
 
-<h1 align="center"> 🔥 Statistics </h1>
+Every panel is an animated SVG: CSS keyframes, fonts and photo embedded as base64, so it runs inside GitHub's image sandbox. No JavaScript.
 
-<p align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=SudarshanProCoder&hide=prs&show_icons=true&title_color=3380C4&icon_color=3380C4&text_color=edf2f7&bg_color=151515"/><br><br>
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=SudarshanProCoder&theme=dark" /><br><br>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SudarshanProCoder&layout=compact&theme=radical" />
+| Piece | Trick |
+|---|---|
+| Chalkboard | Name glyphs converted to paths with fontTools, drawn outline-first with a chalk-grain SVG filter |
+| ASCII me | My photo as 8,300 coloured characters from a 20-colour palette, with a blink, breathing and glitch loop |
+| Terminal & dialog | Typewriter done with a stepped cover that slides off each line |
+| Achievements | Odometer count-up: digit columns scrolling inside clipped windows |
+| Cartridges | Each project is its own SVG inside a link, so it's clickable |
 
+Everything is generated by [`scripts/build.py`](scripts/build.py) — edit the CONFIG block and run `python scripts/build.py`.
 
-<img src="https://github.com/SudarshanProCoder/SudarshanProCoder/blob/main/github-contribution-grid-snake.svg"/>
+</details>
 
-</p>
+<sub>Thanks for playing. Made with chai &amp; code.</sub>
+
+</div>
